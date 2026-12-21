@@ -1,6 +1,6 @@
 # CustomerIQ – Customer Segmentation & Analytics
 
-<h2 align="center">Intern ID: CIS1349</h2>
+## Intern ID: CIS1349
 
 An interactive customer segmentation and analytics dashboard built using **Python, Machine Learning, K-Means Clustering, and Streamlit**.
 
